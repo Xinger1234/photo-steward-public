@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.mcp.json
+.venv/
+__pycache__/
+lesson5_sample_cards/
+test-images/
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]*
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI][fF]
